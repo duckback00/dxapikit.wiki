@@ -1,5 +1,8 @@
+General List of APIs
+[[https://github.com/duckback00/dxapikit/blob/master/images/virtualization_engine_page0.png|alt=APIs]]
 
-![](https://drive.google.com/open?id=0B4f8rzwNMDNMNlMtY1BidlJvTE0)
+Sample API Flow 
+[[https://github.com/duckback00/dxapikit/blob/master/images/virtualization_engine_page1.png|alt=API Flow]]
 
 
 
